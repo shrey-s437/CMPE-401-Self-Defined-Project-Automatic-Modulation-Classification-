@@ -73,8 +73,8 @@ Each model takes the 2 x 128 numbers and gives 11 scores, one for each type. The
 *Parameters are the numbers a network learns. More parameters means a bigger model.
 
 - **VT-CNN2** is the example network that comes with the dataset, so it is the one to beat. It has two convolution layers (256 and 80 filters), a dense layer of 256 units and an output layer.
-- **LSTM** has two LSTM layers with 128 units each, followed by dropout and an output layer. Dropout switches off random units during training so the network does not just memorise the data. Its sizes follow Rajendran et al.
-- **CNN+LSTM** has three convolution layers with 64 filters each (with batch normalisation and ReLU), one pooling layer that halves the signal length, two LSTM layers with 128 units, and a small classifier. The sizes were chosen for this project and are not copied from any paper.
+- **LSTM** has two LSTM layers with 128 units each, followed by dropout and an output layer. Dropout switches off random units during training so the network does not just memorise the data. 
+- **CNN+LSTM** has three convolution layers with 64 filters each (with batch normalisation and ReLU), one pooling layer that halves the signal length, two LSTM layers with 128 units, and a small classifier. 
 
 ---
 
