@@ -1,4 +1,4 @@
-# Radio Signal Classification with Deep Learning
+# Automatic Modulation Classification with Deep Learning
 
 **CMPE 401 self-defined project.** A neural network that looks at a noisy radio signal and says which type of modulation it uses, using only the raw numbers of the signal.
 
