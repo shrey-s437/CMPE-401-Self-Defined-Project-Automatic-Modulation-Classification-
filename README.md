@@ -97,7 +97,6 @@ An LSTM (long short-term memory) network reads data in order and keeps a memory 
 1. **Two LSTM layers** with 128 memory units each read the 128 samples one at a time.
 2. The memory after the last sample goes through **dropout** and an **output layer** of 11 scores. Dropout switches off random units during training so the network does not simply memorise the training data.
 
-Its layer sizes follow the LSTM network of Rajendran et al. That paper used amplitude and phase as input, while this model uses I and Q.
 
 ### CNN+LSTM
 
@@ -107,8 +106,6 @@ A CNN (convolutional neural network) finds short patterns, and an LSTM follows h
 2. **Max-pooling** after the second layer cuts the length from 128 to 64 steps, so the LSTM has fewer steps to read.
 3. **Two LSTM layers** with 128 units each read the 64 steps.
 4. **A classifier** made of dropout, a dense layer of 128 units, ReLU, dropout, and an output layer of 11 scores.
-
-The layer sizes were chosen for this project and are not copied from any paper. The kernel sizes (7, 5, 3), the single pooling layer and the 64 filters were set by hand and not tuned.
 
 ---
 
