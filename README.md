@@ -10,7 +10,7 @@
 | Accuracy on all noise levels | 54.1% | **61.7%** |
 | Parameters (size of the model) | 2,830,427 | **283,595** |
 
-**Contents:** [Objective](#1-project-objective) · [Data](#2-the-data) · [Models](#3-the-three-models) · [Training](#4-training) · [Changes](#5-the-three-changes) · [Results](#6-results) · [Findings](#7-key-findings) · [Limits](#8-limits) · [Usage](#9-usage) · [Files](#10-whats-in-this-repository) · [References](#11-references)
+**Contents:** [Objective](#1-project-objective) · [Data](#2-the-data) · [Models](#3-the-three-models) · [Training](#4-training) · [Changes](#5-the-three-changes) · [Results](#6-results) · [Findings](#7-key-findings) · · [Usage](#8-usage) · [Files](#9-whats-in-this-repository) · [References](#10-references)
 
 ---
 
@@ -175,15 +175,9 @@ For each type, this shows the clean test signal that the CNN+LSTM with 256 units
 5. **Noise sets the limit.** Below about -14 dB, every model is close to guessing.
 6. **WBFM against AM-DSB is still hard** for every model.
 
-## 8. Limits
-
-- Each model was trained once (seed 0), so small differences, such as between 90.1%, 90.9% and 91.3%, are not firm.
-- The data is made by computer. Real radio signals may behave differently.
-- Little tuning was done. The layer sizes were set by hand.
-
 ---
 
-## 9. Usage
+## 8. Usage
 
 The notebook `modulation_classification_three_models.ipynb` contains all the code. It downloads the data, trains the 8 models and makes every table and figure. The trained models are also saved in `results/`, so you can use them without retraining.
 
@@ -210,7 +204,7 @@ The input has shape `(batch, 2, 128)`. The output is 11 scores, one for each typ
 
 ---
 
-## 10. What's in this repository
+## 9. What's in this repository
 
 ```
 modulation_classification_three_models.ipynb   the whole project, step by step
@@ -230,7 +224,7 @@ results/
 
 ---
 
-## 11. References
+## 10. References
 
 1. T. J. O'Shea, J. Corgan, T. C. Clancy, "Convolutional radio modulation recognition networks," EANN 2016.
 2. T. J. O'Shea, N. West, "Radio machine learning dataset generation with GNU Radio," GNU Radio Conference 2016.
