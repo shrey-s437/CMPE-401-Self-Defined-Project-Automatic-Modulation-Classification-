@@ -1,3 +1,5 @@
+# Shrey Singh (84334531)
+
 # Automatic Modulation Classification
 
 **CMPE 401 self-defined project:** a neural network that listens to a noisy radio signal and works out how it was encoded, using only the raw samples.
